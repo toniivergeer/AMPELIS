@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-16 22:28:54.897725 by Eclipse SUMO osmWebWizard.py v1_29_0+0000-ce0d1696109
+<configuration>
+    <net-file value="C:\Users\Usuario\Desktop\AMPELIS\2026-12-16-22-28-30\osm.net.xml.gz"/>
+    <ptlines-file value="C:\Users\Usuario\Desktop\AMPELIS\2026-12-16-22-28-30\osm_ptlines.xml"/>
+    <ptstops-file value="C:\Users\Usuario\Desktop\AMPELIS\2026-12-16-22-28-30\osm_stops.add.xml"/>
+    <output-file value="C:\Users\Usuario\Desktop\AMPELIS\2026-12-16-22-28-30\osm_pt.rou.xml"/>
+    <stopinfos-file value="C:\Users\Usuario\Desktop\AMPELIS\2026-12-16-22-28-30\stopinfos.xml"/>
+    <routes-file value="C:\Users\Usuario\Desktop\AMPELIS\2026-12-16-22-28-30\vehroutes.xml"/>
+    <trips-file value="C:\Users\Usuario\Desktop\AMPELIS\2026-12-16-22-28-30\trips.trips.xml"/>
+    <min-stops value="0"/>
+    <extend-to-fringe value="True"/>
+    <random-begin value="True"/>
+    <seed value="42"/>
+    <ignore-errors value="True"/>
+    <types value="bus,tram,subway,light_rail,train,trolleybus,monorail,minibus,share_taxi,ferry,aerialway"/>
+    <vtype-prefix value="pt_"/>
+    <verbose value="True"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="pt_bus" vClass="bus"/>
+    <vType id="pt_tram" vClass="tram"/>
+    <vType id="pt_train" vClass="rail"/>
+    <vType id="pt_subway" vClass="subway"/>
+    <vType id="pt_light_rail" vClass="rail_urban"/>
+    <vType id="pt_monorail" vClass="rail_urban"/>
+    <vType id="pt_trolleybus" vClass="bus"/>
+    <vType id="pt_minibus" vClass="bus"/>
+    <vType id="pt_share_taxi" vClass="taxi"/>
+    <vType id="pt_aerialway" vClass="cable_car" length="2.5" width="2" personCapacity="4"/>
+    <vType id="pt_ferry" vClass="ship"/>
+    <route id="pt_bus_0120:0" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 43787288#0 43787288#2 43787288#4 29048132 666985082 666985085 338885082 666985069#0 666985069#2 666985069#3 666985064 764137061#0 764137061#3 764137061#4 764137061#6 764137061#8 764137061#11" >
+        <stop busStop="5985342189" duration="20" until="131.0"/> <!-- Francisco Pradilla -->
+        <stop busStop="5985342188" duration="20" until="264.0"/> <!-- Francisco Ayala 2 -->
+    </route>
+    <route id="pt_bus_0122A:0" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 43787288#0 43787288#2 43787288#4 29048132 666985082 666985085 338885082 666985069#0 666985069#2 666985069#3 666985064 764137061#0 764137061#3 764137061#4 764137061#6 764137061#8 764137061#11" >
+        <stop busStop="5985342189" duration="20" until="135.0"/> <!-- Francisco Pradilla -->
+        <stop busStop="5985342188" duration="20" until="214.0"/> <!-- Francisco Ayala 2 -->
+    </route>
+    <route id="pt_bus_0122B:0" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 43787288#0 43787288#2 43787288#4 29048132 666985082 666985085 338885082 666985069#0 666985069#2 666985069#3 666985064 764137061#0 764137061#3 764137061#4 764137061#6 764137061#8 764137061#11" >
+        <stop busStop="5985342189" duration="20" until="136.0"/> <!-- Francisco Pradilla -->
+        <stop busStop="5985342188" duration="20" until="225.0"/> <!-- Francisco Ayala 2 -->
+    </route>
+    <route id="pt_bus_0124:0" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 6065708#0 6065708#2 814532779#0 814532779#2 814532778#0 814532778#1 814532778#2 814532778#3 814532774 814532773#2 155252324#0 155252324#1 155252324#2 155252323 316341981#0 316341981#1 764142051" >
+        <stop busStop="5930737425" duration="20" until="130.0"/> <!-- Avenida de Andalucía 1 -->
+        <stop busStop="9781348352" duration="20" until="203.0"/> <!-- Avenida de Andalucía 2 -->
+    </route>
+    <route id="pt_bus_0124:1" edges="225113275#0 225113275#3 642927423 625511619#0 625511619#1 626351976 120461146#0 120461146#2 120461146#3 814532776 814532777#0 814532777#1 814532777#3 625511613 33903250#0 33903250#2 814532803#0 814532803#2 438422162 438422161 626351970 438422163 626351971 438422151#0 438422151#3 438422151#4 893679599#0 893679599#1 893679599#2 893679599#4 893679599#5 158054202#2 179966277#0 179966277#1 179966277#3 179966277#4" >
+        <stop busStop="9781348330" duration="20" until="82.0"/> <!-- Avenida de Andalucía 2 -->
+        <stop busStop="5930737424" duration="20" until="169.0"/> <!-- Avenida de Andalucía 1 -->
+        <stop busStop="5985342190" duration="20" until="317.0"/> <!-- Avenida del Sur - Delegación Provincial de Salud -->
+        <stop busStop="3198781217" duration="20" until="348.0"/> <!-- Avenida del Sur -->
+    </route>
+    <route id="pt_bus_0126:0" edges="225113275#0 225113275#3 642927423 625511619#0 625511619#1 626351976 120461146#0 120461146#2 120461146#3 814532776 814532777#0 814532777#1 814532777#3 625511613 180019942#0 180019942#1 180019942#2 626351973 29201390#0 29201390#1 29201390#3 158051374#0 158051374#2 -465863275#4 218365246 636667688#0 158054202#2 179966277#0 179966277#1 179966277#3 179966277#4" >
+        <stop busStop="6043563040" duration="20" until="92.0"/> <!-- Avenida de Andalucía 27 -->
+        <stop busStop="5930737424" duration="20" until="179.0"/> <!-- Avenida de Andalucía 1 -->
+    </route>
+    <route id="pt_bus_0126:1" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 6065708#0 6065708#2 814532779#0 814532779#2 814532778#0 814532778#1 814532778#2 814532778#3 814532774 814532773#2 155252324#0 155252324#1 155252324#2 155252323 316341981#0 316341981#1 764142051" >
+        <stop busStop="5930737425" duration="20" until="129.0"/> <!-- Avenida de Andalucía 1 -->
+        <stop busStop="5930737427" duration="20" until="202.0"/> <!-- Avenida de Andalucía 38 - IES Virgen de las Nieves -->
+    </route>
+    <route id="pt_bus_0225:0" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 6065708#0 6065708#2 814532779#0 814532779#2 814532778#0 814532778#1 814532778#2 814532778#3 814532774 814532773#2 155252324#0 155252324#1 155252324#2 155252323 316341981#0 316341981#1 764142051" >
+        <stop busStop="5930737425" duration="20" until="131.0"/> <!-- Avenida de Andalucía 1 -->
+        <stop busStop="9781348352" duration="20" until="202.0"/> <!-- Avenida de Andalucía 2 -->
+    </route>
+    <route id="pt_bus_0226:0" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 6065708#0 6065708#2 814532779#0 814532779#2 814532778#0 814532778#1 814532778#2 814532778#3 814532774 814532773#2 155252324#0 155252324#1 155252324#2 155252323 316341981#0 316341981#1 764142051" >
+        <stop busStop="5930737425" duration="20" until="162.0"/> <!-- Avenida de Andalucía 1 -->
+        <stop busStop="9781348352" duration="20" until="234.0"/> <!-- Avenida de Andalucía 2 -->
+    </route>
+    <route id="pt_bus_0323:0" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 6065708#0 6065708#2 814532779#0 814532779#2 814532778#0 814532778#1 814532778#2 814532778#3 814532774 814532773#2 155252324#0 155252324#1 155252324#2 155252323 316341981#0 316341981#1 764142051" >
+        <stop busStop="5930737425" duration="20" until="195.0"/> <!-- Avenida de Andalucía 1 -->
+    </route>
+    <route id="pt_bus_0325:0" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 6065708#0 6065708#2 814532779#0 814532779#2 814532778#0 814532778#1 814532778#2 814532778#3 814532774 814532773#2 155252324#0 155252324#1 155252324#2 155252323 316341981#0 316341981#1 764142051" >
+        <stop busStop="5930737425" duration="20" until="203.0"/> <!-- Avenida de Andalucía 1 -->
+    </route>
+    <route id="pt_bus_111:0" color="74,74,74" edges="545119343#0 545119343#6 672370045 672370044 672370043 28375375 28375376#0 28375376#2 28375376#4 28375376#6 28375376#9 28375376#10 669904985 669904986 1286513333 438422159#0 438422159#2 947448622 947448621 947448620 626351970 151640842#0 151640842#1 151640842#3 151640842#4 151640842#6 151640842#7 151640842#8 151640842#9 151640842#10 1057595868 211675614 211675607#0 211675607#2 1014252512#2 635421584#0 635421584#2 635421584#3" >
+        <stop busStop="6043563037" duration="20" until="62.0"/> <!-- Carretera de Málaga 69 -->
+        <stop busStop="5592213425" duration="20" until="148.0"/> <!-- Carretera de Málaga - Las Torres -->
+        <stop busStop="1348093285" duration="20" until="233.0"/> <!-- Carretera de Málaga - Villa Pineda -->
+        <stop busStop="6043563042" duration="20" until="420.0"/> <!-- Camino de Ronda 177 - Estadio de la Juventud -->
+        <stop busStop="6043563044" duration="20" until="512.0"/> <!-- Camino de Ronda 157 -->
+        <stop busStop="6043563045" duration="20" until="576.0"/> <!-- Camino de Ronda 153 -->
+    </route>
+    <route id="pt_bus_11:0" color="156,148,198" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 625511614 625511613 33903250#0 33903250#2 814532803#0 814532803#2 438422162 438422161 626351970 151640842#0 151640842#1 151640842#3 151640842#4 151640842#6 151640842#7 151640842#8 151640842#9 151640842#10 1057595868 211675614 211675607#0 211675607#2 1014252512#2 635421584#0 635421584#2 635421584#3" >
+        <stop busStop="1144242376" duration="20" until="67.0"/> <!-- Avenida de la Constitución 50 - Caleta - Hospital -->
+        <stop busStop="3071122310" duration="20" until="144.0"/> <!-- Avenida de Andalucía 18 -->
+        <stop busStop="4215841938" duration="20" until="220.0"/> <!-- Villarejo -->
+        <stop busStop="6043563042" duration="20" until="383.0"/> <!-- Camino de Ronda 177 - Estadio de la Juventud -->
+        <stop busStop="6043563044" duration="20" until="471.0"/> <!-- Camino de Ronda 157 -->
+        <stop busStop="6043563045" duration="20" until="539.0"/> <!-- Camino de Ronda 153 -->
+    </route>
+    <route id="pt_bus_121:0" color="74,74,74" edges="943229538#0 635421583#0 635421583#3 1325622111#1 1325622111#2 374796807#0 374796807#2 374796807#3 374796807#4 26343854#1 1057595866#0 1057595866#1 1057595866#3 1057595866#6 1057595866#7 1057595866#8 1057595866#10 626351971 438422158#0 438422158#2 438422158#3 673948496 626351972 262293605#0 262293605#2 262293605#3 438422162 465862633 1286513332#0 1286513332#2 -1286513333 -669904986 -305235648 -28375376#11 -28375376#9 -28375376#7 -28375376#5 -28375376#3 -28375376#1 672370042 45702373#0 45702373#2 45702373#3 45702373#4 45702373#6 45702373#7 45702373#8 45702373#9 45702373#10 45702373#11 644731753#3 626351976 625511617 155252324#0 155252324#1 155252324#2 155252323 316341981#0 316341981#1 28100431 764142050#0 764142050#1 28100453" >
+        <stop busStop="6045643376" duration="20" until="42.0"/> <!-- Camino de Ronda 172 -->
+        <stop busStop="3071122299" duration="20" until="117.0"/> <!-- Camino de Ronda 184 -->
+        <stop busStop="6045643374" duration="20" until="206.0"/> <!-- Camino de Ronda 194 - Estadio de la Juventud -->
+        <stop busStop="1728805946" duration="20" until="330.0"/> <!-- Camino de Ronda 210 -->
+        <stop busStop="-6323947248" duration="20" until="517.0"/> <!-- Carretera de Málaga - Villarejo -->
+        <stop busStop="-1348093280" duration="20" until="631.0"/> <!-- Carretera de Málaga 54 - Frente Las Torres -->
+        <stop busStop="6043563038" duration="20" until="691.0"/> <!-- Circunvalación Encina 4 -->
+        <stop busStop="6045643372" duration="20" until="790.0"/> <!-- Avenida de Andalucía - Sindicatos -->
+    </route>
+    <route id="pt_bus_21:0" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 43787288#0 43787288#2 43787288#4 29048132 666985082 666985085 338885082 211680454#0 211680454#2 211680454#3 211680454#5" >
+        <stop busStop="1144242376" duration="20" until="67.0"/> <!-- Avenida de la Constitución 50 - Caleta - Hospital -->
+        <stop busStop="3071122310" duration="20" until="143.0"/> <!-- Avenida de Andalucía 18 -->
+        <stop busStop="7086064397" duration="20" until="216.0"/> <!-- Francisco Pradilla 6 -->
+    </route>
+    <route id="pt_bus_21:1" edges="43787289#0 43787289#3 43787289#6 43787289#8 43787289#9 666985064 211680455 211680456 666985074 666985077 151640853#0 151640853#2 151640853#4 666985088 625511614 625511613 33903250#0 33903250#2 814532803#0 814532803#2 438422162 438422161 626351970 438422163 626351971 438422151#0 438422151#3 438422151#4 893679599#0 893679599#1 893679599#2 893679599#4 893679599#5 158054202#2 179966277#0 179966277#1 179966277#3 179966277#4" >
+        <stop busStop="7086064396" duration="20" until="137.0"/> <!-- Francisco Pradilla - Frente a 6 -->
+        <stop busStop="4428321978" duration="20" until="245.0"/> <!-- Cruz del Sur 3 - Villarejo -->
+        <stop busStop="5985342190" duration="20" until="645.0"/> <!-- Avenida del Sur - Delegación Provincial de Salud -->
+        <stop busStop="7069414903" duration="20" until="724.0"/> <!-- Avenida de la Constitución 41 - Caleta - Juzgados -->
+    </route>
+    <route id="pt_bus_25:0" color="1,158,228" edges="1206093421#0 1206093421#1 1206093423#0 1206093423#2 1206093423#3 1206093423#4 1206093422 635997514#0 -541630969#1 -541630969#0 -43548770#2 -43548770#1 -43548770#0 541630967#0 376306169#0 376306169#1 635997533#1 635997526 515270233 635997530 515270232#0 515270232#1 515270232#2 -43548757#3 -43548757#1 -43548757#0 43548798#1 43548798#2 -821656393#1 -941033579#3" >
+        <stop busStop="-7190350789" duration="20" until="107.0"/> <!-- Mecina Bombarón -->
+        <stop busStop="7190350788" duration="20" until="175.0"/> <!-- Ramón y Cajal -->
+        <stop busStop="-7190350787" duration="20" until="225.0"/> <!-- Plaza de la Ilusión -->
+        <stop busStop="-7190350786" duration="20" until="287.0"/> <!-- Arabial 109 -->
+    </route>
+    <route id="pt_bus_4:0" color="228,0,16" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 625511614 625511613 33903250#0 33903250#2 814532803#0 814532803#2 438422162 465862633 1286513332#0 1286513332#2 -1286513333 -669904986 -305235648 -28375376#11 -28375376#9 -28375376#7 -28375376#5 -28375376#3 -28375376#1 672370042 45702373#0 45702373#2 45702373#3 45702373#4 45702373#6 45702373#7 45702373#8 45702373#9 45702373#10 45702373#11 644731753#3 626351976 625511617 155252324#0 155252324#1 155252324#2 155252323 316341981#0 316341981#1 764142051" >
+        <stop busStop="4215841935" duration="20" until="65.0"/> <!-- Caleta - Hospital -->
+        <stop busStop="4215841938" duration="20" until="175.0"/> <!-- Villarejo -->
+        <stop busStop="-1348093280" duration="20" until="504.0"/> <!-- Carretera de Málaga 54 - Frente Las Torres -->
+        <stop busStop="6043563038" duration="20" until="578.0"/> <!-- Circunvalación Encina 4 -->
+        <stop busStop="6045643372" duration="20" until="685.0"/> <!-- Avenida de Andalucía - Sindicatos -->
+    </route>
+    <route id="pt_bus_4:1" color="228,0,16" edges="545119343#0 545119343#6 672370045 672370044 672370043 28375375 28375376#0 28375376#2 28375376#4 28375376#6 28375376#9 28375376#10 669904985 669904986 1286513333 438422159#0 438422159#2 947448622 947448621 947448620 626351970 438422163 626351971 438422151#0 438422151#3 438422151#4 151640838#1 151640838#3 -465863275#4 218365246 636667688#0 158054202#2 179966277#0 179966277#1 179966277#3 179966277#4" >
+        <stop busStop="6043563037" duration="20" until="64.0"/> <!-- Carretera de Málaga 69 -->
+        <stop busStop="5592213425" duration="20" until="136.0"/> <!-- Carretera de Málaga - Las Torres -->
+        <stop busStop="1348093285" duration="20" until="204.0"/> <!-- Carretera de Málaga - Villa Pineda -->
+        <stop busStop="4215841937" duration="20" until="393.0"/> <!-- Caleta - Juzgados -->
+    </route>
+    <route id="pt_bus_5:0" color="100,131,42" edges="943229538#0 635421583#0 635421583#3 1325622111#1 1325622111#2 374796807#0 374796807#2 374796807#3 374796807#4 26343854#1 1057595866#0 1057595866#1 1057595866#3 1057595866#6 1057595866#7 1057595866#8 1057595866#10 626351971 438422151#0 438422151#3 438422151#4 151640838#1 151640838#3 158061228#0 158061228#2 467786360#1 467786360#4 828792817#2 467786357 467786354#0 467786354#2 467786352 467786347 467786350" >
+        <stop busStop="6045643376" duration="20" until="42.0"/> <!-- Camino de Ronda 172 -->
+        <stop busStop="3071122299" duration="20" until="102.0"/> <!-- Camino de Ronda 184 -->
+        <stop busStop="6045643374" duration="20" until="158.0"/> <!-- Camino de Ronda 194 - Estadio de la Juventud -->
+        <stop busStop="1728805946" duration="20" until="246.0"/> <!-- Camino de Ronda 210 -->
+        <stop busStop="7183668869" duration="20" until="680.0"/> <!-- Ribera del Beiro - Hospital Materno Infantil -->
+        <stop busStop="7183668868" duration="20" until="728.0"/> <!-- Ribera del Beiro 10 - Mondragones -->
+    </route>
+    <route id="pt_bus_5:1" color="100,131,42" edges="-467786350 -467786347 -467786352 -467786354#3 -467786354#1 -467786357 28238905#0 28238905#2 828792814 828792815#0 828792815#2 146605187#0 146605187#3 146605187#4 29201059#0 146605227#1 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 625511614 625511613 33903250#0 33903250#2 814532803#0 814532803#2 438422162 438422161 626351970 151640842#0 151640842#1 151640842#3 151640842#4 151640842#6 151640842#7 151640842#8 151640842#9 151640842#10 1057595868 211675614 211675607#0 211675607#2 1014252512#2 635421584#0 635421584#2 635421584#3" >
+        <stop busStop="-7183668867" duration="20" until="46.0"/> <!-- Ribera del Beiro - Frente a 14 -->
+        <stop busStop="7183668870" duration="20" until="132.0"/> <!-- Nuestra Señora de la Salud 5 -->
+        <stop busStop="4428321978" duration="20" until="209.0"/> <!-- Cruz del Sur 3 - Villarejo -->
+        <stop busStop="6043563042" duration="20" until="285.0"/> <!-- Camino de Ronda 177 - Estadio de la Juventud -->
+        <stop busStop="6043563044" duration="20" until="374.0"/> <!-- Camino de Ronda 157 -->
+        <stop busStop="6043563045" duration="20" until="431.0"/> <!-- Camino de Ronda 153 -->
+    </route>
+    <route id="pt_bus_9:0" color="57,171,51" edges="943229538#0 635421583#0 635421583#3 1325622111#1 1325622111#2 374796807#0 374796807#2 374796807#3 374796807#4 26343854#1 1057595866#0 1057595866#1 1057595866#3 1057595866#6 1057595866#7 1057595866#8 1057595866#10 626351971 438422158#0 438422158#2 438422158#3 673948496 626351972 262293606#0 262293606#2 262293606#4 626351973 666985089 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 6065708#0 6065708#2 814532779#0 814532779#2 814532778#0 814532778#1 814532778#2 814532778#3 814532774 814532773#2 155252324#0 155252324#1 155252324#2 155252323 316341981#0 316341981#1 764142051" >
+        <stop busStop="6045643376" duration="20" until="57.0"/> <!-- Camino de Ronda 172 -->
+        <stop busStop="3071122299" duration="20" until="117.0"/> <!-- Camino de Ronda 184 -->
+        <stop busStop="6045643374" duration="20" until="194.0"/> <!-- Camino de Ronda 194 - Estadio de la Juventud -->
+        <stop busStop="1728805946" duration="20" until="316.0"/> <!-- Camino de Ronda 210 -->
+        <stop busStop="3071122309" duration="20" until="551.0"/> <!-- Cruz del Sur 2 - Villarejo -->
+        <stop busStop="5930737427" duration="20" until="657.0"/> <!-- Avenida de Andalucía 38 - IES Virgen de las Nieves -->
+        <stop busStop="6045643372" duration="20" until="741.0"/> <!-- Avenida de Andalucía - Sindicatos -->
+    </route>
+    <route id="pt_bus_9:1" color="57,171,51" edges="545119343#0 545119343#6 672370045 672370044 672370043 28375375 672370042 45702373#0 45702373#2 45702373#3 45702373#4 45702373#6 45702373#7 45702373#8 45702373#9 45702373#10 45702373#11 644731753#3 626351976 120461146#0 120461146#2 120461146#3 814532776 814532777#0 814532777#1 814532777#3 625511613 33903250#0 33903250#2 814532803#0 814532803#2 438422162 438422161 626351970 151640842#0 151640842#1 151640842#3 151640842#4 151640842#6 151640842#7 151640842#8 151640842#9 151640842#10 1057595868 211675614 211675607#0 211675607#2 1014252512#2 635421584#0 635421584#2 635421584#3" >
+        <stop busStop="6043563037" duration="20" until="63.0"/> <!-- Carretera de Málaga 69 -->
+        <stop busStop="6043563038" duration="20" until="129.0"/> <!-- Circunvalación Encina 4 -->
+        <stop busStop="6043563040" duration="20" until="224.0"/> <!-- Avenida de Andalucía 27 -->
+        <stop busStop="5930737419" duration="20" until="282.0"/> <!-- Avenida de Andalucía - Frente a IES Virgen de las Nieves -->
+        <stop busStop="4428321978" duration="20" until="371.0"/> <!-- Cruz del Sur 3 - Villarejo -->
+        <stop busStop="6043563042" duration="20" until="454.0"/> <!-- Camino de Ronda 177 - Estadio de la Juventud -->
+        <stop busStop="6043563044" duration="20" until="542.0"/> <!-- Camino de Ronda 157 -->
+        <stop busStop="6043563045" duration="20" until="597.0"/> <!-- Camino de Ronda 153 -->
+    </route>
+    <route id="pt_bus_N1:0" color="90,57,40" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 625511614 625511613 33903250#0 33903250#2 814532803#0 814532803#2 438422162 465862633 1286513332#0 1286513332#2 -1286513333 -669904986 -305235648 -28375376#11 -28375376#9 -28375376#7 -28375376#5 -28375376#3 -28375376#1 672370042 161793159 672370046 1180946529#0 1180946529#2" >
+        <stop busStop="1144242376" duration="20" until="57.0"/> <!-- Avenida de la Constitución 50 - Caleta - Hospital -->
+        <stop busStop="3071122310" duration="20" until="138.0"/> <!-- Avenida de Andalucía 18 -->
+        <stop busStop="-6323947248" duration="20" until="559.0"/> <!-- Carretera de Málaga - Villarejo -->
+        <stop busStop="-1348093280" duration="20" until="678.0"/> <!-- Carretera de Málaga 54 - Frente Las Torres -->
+    </route>
+    <route id="pt_bus_N1:1" color="90,57,40" edges="545119343#0 545119343#6 672370045 672370044 672370043 28375375 28375376#0 28375376#2 28375376#4 28375376#6 28375376#9 28375376#10 669904985 669904986 1286513333 438422159#0 438422159#2 947448622 947448621 947448620 626351970 438422163 626351971 438422151#0 438422151#3 438422151#4 893679599#0 893679599#1 893679599#2 893679599#4 893679599#5 158054202#2 179966277#0 179966277#1 179966277#3 179966277#4" >
+        <stop busStop="6043563037" duration="20" until="66.0"/> <!-- Carretera de Málaga 69 -->
+        <stop busStop="5592213425" duration="20" until="138.0"/> <!-- Carretera de Málaga - Las Torres -->
+        <stop busStop="1348093285" duration="20" until="230.0"/> <!-- Carretera de Málaga - Villa Pineda -->
+        <stop busStop="7069414902" duration="20" until="711.0"/> <!-- Avenida del Sur - Delegación Provincial de Salud -->
+        <stop busStop="7069414903" duration="20" until="795.0"/> <!-- Avenida de la Constitución 41 - Caleta - Juzgados -->
+    </route>
+    <route id="pt_bus_N3:0" color="189,106,15" edges="764142044 764142046#0 764142046#3 764142046#5 764142046#6 764142046#7 764142046#9 211680456 666985074 666985077 151640853#0 151640853#2 151640853#4 666985088 625511614 625511613 33903250#0 33903250#2 814532803#0 814532803#2 438422162 438422161 626351970 438422163 626351971 438422151#0 438422151#3 438422151#4 893679599#0 893679599#1 893679599#2 893679599#4 893679599#5 158054202#2 179966277#0 179966277#1 179966277#3 179966277#4" >
+        <stop busStop="7086064400" duration="20" until="55.0"/> <!-- Francisco Ayala 29 -->
+        <stop busStop="7086064396" duration="20" until="133.0"/> <!-- Francisco Pradilla - Frente a 6 -->
+        <stop busStop="4428321978" duration="20" until="239.0"/> <!-- Cruz del Sur 3 - Villarejo -->
+        <stop busStop="7069414902" duration="20" until="457.0"/> <!-- Avenida del Sur - Delegación Provincial de Salud -->
+        <stop busStop="7069414903" duration="20" until="534.0"/> <!-- Avenida de la Constitución 41 - Caleta - Juzgados -->
+    </route>
+    <route id="pt_bus_N5:0" color="0,165,173" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 158061228#0 158061228#2 467786360#1 467786360#4 828792817#2 467786357 467786354#0 467786354#2 467786352 467786347 467786350" >
+        <stop busStop="1144242376" duration="20" until="66.0"/> <!-- Avenida de la Constitución 50 - Caleta - Hospital -->
+        <stop busStop="7183668868" duration="20" until="152.0"/> <!-- Ribera del Beiro 10 - Mondragones -->
+    </route>
+    <route id="pt_bus_N6:0" color="204,153,0" edges="155575181#5" >
+        <stop busStop="1144242376" duration="20" until="42.0"/> <!-- Avenida de la Constitución 50 - Caleta - Hospital -->
+    </route>
+    <route id="pt_bus_N6:1" color="204,153,0" edges="155575181#5 1081121013#2 673664915 465863275#2 158061228#0 158061228#2 467786360#1 467786360#4 828792817#2 467786357 467786354#0 467786354#2 467786352 467786347 467786350" >
+        <stop busStop="1144242376" duration="20" until="42.0"/> <!-- Avenida de la Constitución 50 - Caleta - Hospital -->
+        <stop busStop="7183668868" duration="20" until="142.0"/> <!-- Ribera del Beiro 10 - Mondragones -->
+    </route>
+    <route id="pt_bus_U1:0" color="107,91,164" edges="545119343#0 545119343#6 672370045 672370044 672370043 28375375 28375376#0 28375376#2 28375376#4 28375376#6 28375376#9 28375376#10 669904985 669904986 1286513333 438422159#0 438422159#2 947448622 947448621 947448620 626351970 438422163 626351971 438422151#0 438422151#3 438422151#4 151640838#1 151640838#3 158061228#0 158061228#2 467786360#1 467786360#4 828792817#2 467786357 467786354#0 467786354#2 467786352 467786347 467786350" >
+        <stop busStop="6043563037" duration="20" until="76.0"/> <!-- Carretera de Málaga 69 -->
+        <stop busStop="5592213425" duration="20" until="154.0"/> <!-- Carretera de Málaga - Las Torres -->
+        <stop busStop="1348093285" duration="20" until="237.0"/> <!-- Carretera de Málaga - Villa Pineda -->
+        <stop busStop="7183668868" duration="20" until="826.0"/> <!-- Ribera del Beiro 10 - Mondragones -->
+    </route>
+    <route id="pt_bus_U1:1" color="107,91,164" edges="155575181#0 155575181#3 155575181#5 1081121013#2 673664915 465863275#2 672480476#0 672480476#2 29201402#0 29201402#2 29201402#3 29201402#4 672370047#0 672370047#1 625511615#0 625511615#1 625511615#2 666985088 625511614 625511613 33903250#0 33903250#2 814532803#0 814532803#2 438422162 465862633 1286513332#0 1286513332#2 -1286513333 -669904986 -305235648 -28375376#11 -28375376#9 -28375376#7 -28375376#5 -28375376#3 -28375376#1 672370042 161793159 672370046 1180946529#0 1180946529#2" >
+        <stop busStop="1144242376" duration="20" until="79.0"/> <!-- Avenida de la Constitución 50 - Caleta - Hospital -->
+        <stop busStop="3071122310" duration="20" until="156.0"/> <!-- Avenida de Andalucía 18 -->
+        <stop busStop="-6323947248" duration="20" until="319.0"/> <!-- Carretera de Málaga - Villarejo -->
+        <stop busStop="-1348093280" duration="20" until="439.0"/> <!-- Carretera de Málaga 54 - Frente Las Torres -->
+    </route>
+    <route id="pt_light_rail_L1:0" color="192,11,49" edges="520308747#0 520308747#1 520308747#2 520308747#3 1411944501#0 1411944501#1 1411944501#2 1411944501#3 1411944501#4 1411944501#5 1411944498#0 1411944498#1 1411944498#2 1411944498#3 1411944494#0 1411944494#1 1411944494#2 1411944494#3 591255067#0 591255067#1 591255067#2 591255067#3 591255067#4 591255067#5 1411944492#0 1411944492#1 1411944492#2" >
+        <stop busStop="5071568580" duration="20" until="53.0"/> <!-- Luis Amador -->
+        <stop busStop="5902085861" duration="20" until="139.0"/> <!-- Villarejo -->
+        <stop busStop="5902085862" duration="20" until="305.0"/> <!-- Caleta -->
+    </route>
+    <route id="pt_light_rail_L1:1" color="192,11,49" edges="1411944490 1411944493#1 1411944493#2 1411944493#3 1411944493#4 591255068#0 591255068#1 591255068#2 591255068#3 1411944495#0 1411944495#1 1411944495#2 1411944495#3 1411944496#1 1411944496#2 1411944497#0 1411944497#1 1411944497#2 1411944497#3 520308748#0 520308748#1 520308748#2 520308748#3 520308748#4 520308748#5" >
+        <stop busStop="5902085860" duration="20" until="123.0"/> <!-- Villarejo -->
+        <stop busStop="4211639685" duration="20" until="220.0"/> <!-- Luis Amador -->
+    </route>
+    <route id="pt_train_68:0" edges="1468861970" >
+        <stop busStop="6755607702" duration="20" until="31.0"/> <!-- Granada -->
+    </route>
+    <route id="pt_train_AVANT:0" edges="974035099 1365947169 1468861966#0 1468861966#1 120446615#0 120446615#1" >
+        <stop busStop="6755607703" duration="20" until="169.0"/> <!-- Granada -->
+    </route>
+    <flow id="pt_bus_N5:0" type="pt_bus" route="pt_bus_N5:0" begin="3.0" end="3603.0" period="600" line="N5:0" >
+        <param key="name" value="Bus N5: Triunfo → Joaquina Eguaras → Modesto Cendoya"/>
+        <param key="completeness" value="0.08"/>
+    </flow>
+    <flow id="pt_train_68:0" type="pt_train" route="pt_train_68:0" begin="132.0" end="3732.0" period="600" line="68:0" >
+        <param key="name" value="FFCC Granada - Almería"/>
+        <param key="completeness" value="0.11"/>
+    </flow>
+    <flow id="pt_light_rail_L1:0" type="pt_light_rail" route="pt_light_rail_L1:0" begin="133.0" end="3733.0" period="480" line="L1:0" >
+        <param key="name" value="Línea 1 - Metro de Granada (Albolote→Armilla)"/>
+        <param key="completeness" value="0.12"/>
+    </flow>
+    <flow id="pt_light_rail_L1:1" type="pt_light_rail" route="pt_light_rail_L1:1" begin="165.0" end="3765.0" period="480" line="L1:1" >
+        <param key="name" value="Línea 1 - Metro de Granada (Armilla→Albolote)"/>
+        <param key="completeness" value="0.08"/>
+    </flow>
+    <flow id="pt_bus_4:0" type="pt_bus" route="pt_bus_4:0" begin="201.0" end="3801.0" period="600" line="4:0" >
+        <param key="name" value="Bus 4: Zaidín → Chana"/>
+        <param key="completeness" value="0.12"/>
+    </flow>
+    <flow id="pt_bus_N1:0" type="pt_bus" route="pt_bus_N1:0" begin="207.0" end="3807.0" period="600" line="N1:0" >
+        <param key="name" value="Bus N1: Villarejo → Bobadilla"/>
+        <param key="completeness" value="0.24"/>
+    </flow>
+    <flow id="pt_bus_4:1" type="pt_bus" route="pt_bus_4:1" begin="227.0" end="3827.0" period="600" line="4:1" >
+        <param key="name" value="Bus 4: Chana → Zaidín"/>
+        <param key="completeness" value="0.12"/>
+    </flow>
+    <flow id="pt_bus_U1:0" type="pt_bus" route="pt_bus_U1:0" begin="253.0" end="3853.0" period="600" line="U1:0" >
+        <param key="name" value="Bus U1: Campus Aynadamar → Cartuja"/>
+        <param key="completeness" value="0.21"/>
+    </flow>
+    <flow id="pt_bus_5:0" type="pt_bus" route="pt_bus_5:0" begin="303.0" end="3903.0" period="600" line="5:0" >
+        <param key="name" value="Bus 5: Beethoveen → Parque Nueva Granada"/>
+        <param key="completeness" value="0.10"/>
+    </flow>
+    <flow id="pt_bus_25:0" type="pt_bus" route="pt_bus_25:0" begin="321.0" end="3921.0" period="600" line="25:0" >
+        <param key="name" value="Bus 25: Parque de las Alquerías (Club Deportivo → Rosaleda → Traumatología)"/>
+        <param key="completeness" value="0.14"/>
+    </flow>
+    <flow id="pt_bus_9:0" type="pt_bus" route="pt_bus_9:0" begin="326.0" end="3926.0" period="600" line="9:0" >
+        <param key="name" value="Bus 9: Los Rebites → Chana"/>
+        <param key="completeness" value="0.12"/>
+    </flow>
+    <flow id="pt_bus_111:0" type="pt_bus" route="pt_bus_111:0" begin="15.0" end="3615.0" period="600" line="111:0" >
+        <param key="name" value="Bus 111: Búho Camino de Ronda → Ayuntamiento → Gran Vía"/>
+        <param key="completeness" value="0.08"/>
+    </flow>
+    <flow id="pt_bus_N3:0" type="pt_bus" route="pt_bus_N3:0" begin="353.0" end="3953.0" period="600" line="N3:0" >
+        <param key="name" value="Bus N3: Cerrillo de Maracena → Triunfo"/>
+        <param key="completeness" value="0.28"/>
+    </flow>
+    <flow id="pt_bus_N6:0" type="pt_bus" route="pt_bus_N6:0" begin="362.0" end="3962.0" period="600" line="N6:0" >
+        <param key="name" value="Bus N6: Casería del Cerro → Avenida de Pulianas → Caleta"/>
+        <param key="completeness" value="0.06"/>
+    </flow>
+    <flow id="pt_bus_0124:0" type="pt_bus" route="pt_bus_0124:0" begin="383.0" end="3983.0" period="600" line="0124:0" >
+        <param key="name" value="Bus 0124: Granada → Atarfe (por Avenida de la Cañada)"/>
+        <param key="completeness" value="0.07"/>
+    </flow>
+    <flow id="pt_bus_0124:1" type="pt_bus" route="pt_bus_0124:1" begin="389.0" end="3989.0" period="600" line="0124:1" >
+        <param key="name" value="Bus 0124: Atarfe → Granada (por Avenida de la Cañada)"/>
+        <param key="completeness" value="0.15"/>
+    </flow>
+    <flow id="pt_bus_9:1" type="pt_bus" route="pt_bus_9:1" begin="406.0" end="4006.0" period="600" line="9:1" >
+        <param key="name" value="Bus 9: Chana → Los Rebites"/>
+        <param key="completeness" value="0.12"/>
+    </flow>
+    <flow id="pt_bus_0126:0" type="pt_bus" route="pt_bus_0126:0" begin="418.0" end="4018.0" period="600" line="0126:0" >
+        <param key="name" value="Bus 0126: Caparacena → Urbanización Los Cortijos → Medina Elvira → Atarfe → Granada"/>
+        <param key="completeness" value="0.07"/>
+    </flow>
+    <flow id="pt_bus_0126:1" type="pt_bus" route="pt_bus_0126:1" begin="437.0" end="4037.0" period="600" line="0126:1" >
+        <param key="name" value="Bus 0126: Granada → Atarfe → Medina Elvira → Urbanización Los Cortijos → Caparacena"/>
+        <param key="completeness" value="0.09"/>
+    </flow>
+    <flow id="pt_bus_N1:1" type="pt_bus" route="pt_bus_N1:1" begin="441.0" end="4041.0" period="600" line="N1:1" >
+        <param key="name" value="Bus N1: Bobadilla → Villarejo"/>
+        <param key="completeness" value="0.28"/>
+    </flow>
+    <flow id="pt_bus_5:1" type="pt_bus" route="pt_bus_5:1" begin="483.0" end="4083.0" period="600" line="5:1" >
+        <param key="name" value="Bus 5: Parque Nueva Granada → Beethoveen"/>
+        <param key="completeness" value="0.11"/>
+    </flow>
+    <flow id="pt_bus_N6:1" type="pt_bus" route="pt_bus_N6:1" begin="484.0" end="4084.0" period="600" line="N6:1" >
+        <param key="name" value="Bus N6: Caleta → Avenida de Pulianas → Casería del Cerro"/>
+        <param key="completeness" value="0.14"/>
+    </flow>
+    <flow id="pt_bus_121:0" type="pt_bus" route="pt_bus_121:0" begin="15.0" end="3615.0" period="600" line="121:0" >
+        <param key="name" value="Bus 121: Búho Gran Vía → Violón → Camino de Ronda"/>
+        <param key="completeness" value="0.08"/>
+    </flow>
+    <flow id="pt_bus_U1:1" type="pt_bus" route="pt_bus_U1:1" begin="485.0" end="4085.0" period="600" line="U1:1" >
+        <param key="name" value="Bus U1: Cartuja → Campus Aynadamar"/>
+        <param key="completeness" value="0.11"/>
+    </flow>
+    <flow id="pt_bus_0122A:0" type="pt_bus" route="pt_bus_0122A:0" begin="508.0" end="4108.0" period="600" line="0122A:0" >
+        <param key="name" value="Bus 0122A: Granada → Maracena → Albolote → Atarfe"/>
+        <param key="completeness" value="0.05"/>
+    </flow>
+    <flow id="pt_bus_11:0" type="pt_bus" route="pt_bus_11:0" begin="535.0" end="4135.0" period="600" line="11:0" >
+        <param key="name" value="Bus 11: Circular Camino de Ronda - Ayuntamiento - Gran Vía"/>
+        <param key="completeness" value="0.10"/>
+    </flow>
+    <flow id="pt_bus_21:0" type="pt_bus" route="pt_bus_21:0" begin="574.0" end="4174.0" period="600" line="21:0" >
+        <param key="name" value="Bus 21: Estación de Autobuses → Centro → Parque de las Ciencias"/>
+        <param key="completeness" value="0.10"/>
+    </flow>
+    <flow id="pt_bus_21:1" type="pt_bus" route="pt_bus_21:1" begin="583.0" end="4183.0" period="600" line="21:1" >
+        <param key="name" value="Bus 21: Parque de las Ciencias → Centro → Estación de Autobuses"/>
+        <param key="completeness" value="0.17"/>
+    </flow>
+    <flow id="pt_bus_0120:0" type="pt_bus" route="pt_bus_0120:0" begin="17.0" end="3617.0" period="600" line="0120:0" >
+        <param key="name" value="Bus 0120: Granada → Maracena"/>
+        <param key="completeness" value="0.09"/>
+    </flow>
+    <flow id="pt_bus_0225:0" type="pt_bus" route="pt_bus_0225:0" begin="52.0" end="3652.0" period="600" line="0225:0" >
+        <param key="name" value="Bus 0225: Granada → Pinos Puente"/>
+        <param key="completeness" value="0.07"/>
+    </flow>
+    <flow id="pt_bus_0226:0" type="pt_bus" route="pt_bus_0226:0" begin="58.0" end="3658.0" period="600" line="0226:0" >
+        <param key="name" value="Bus 0226: Granada → Pinos Puente → Zujaira"/>
+        <param key="completeness" value="0.06"/>
+    </flow>
+    <flow id="pt_bus_0323:0" type="pt_bus" route="pt_bus_0323:0" begin="63.0" end="3663.0" period="600" line="0323:0" >
+        <param key="name" value="Bus 0323: Granada → Olivares → Tiena → Moclín → Tózar → Limones"/>
+        <param key="completeness" value="0.06"/>
+    </flow>
+    <flow id="pt_bus_0325:0" type="pt_bus" route="pt_bus_0325:0" begin="93.0" end="3693.0" period="600" line="0325:0" >
+        <param key="name" value="Bus 0325: Granada → Pinos Puente → Zujaira → Obéilar → Illora → Alomartes → Bracana → Tocón"/>
+        <param key="completeness" value="0.03"/>
+    </flow>
+    <flow id="pt_bus_0122B:0" type="pt_bus" route="pt_bus_0122B:0" begin="119.0" end="3719.0" period="600" line="0122B:0" >
+        <param key="name" value="Bus 0122B: Granada → Maracena → Albolote → Atarfe"/>
+        <param key="completeness" value="0.05"/>
+    </flow>
+    <flow id="pt_train_AVANT:0" type="pt_train" route="pt_train_AVANT:0" begin="131.0" end="3731.0" period="600" line="AVANT:0" >
+        <param key="name" value="AVANT Málaga → Granada"/>
+        <param key="completeness" value="0.10"/>
+    </flow>
+</routes>

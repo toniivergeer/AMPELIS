@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-16T22:28:52.787214+01:00 by Eclipse SUMO netconvert 1.29.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <type-files value="${SUMO_HOME}\data\typemap\osmNetconvert.typ.xml,${SUMO_HOME}\data\typemap\osmNetconvertShips.typ.xml,${SUMO_HOME}\data\typemap\osmNetconvertAerialway.typ.xml"/>
+        <osm-files value="osm_bbox.osm.xml.gz"/>
+    </input>
+
+    <output>
+        <output-file value="osm.net.xml.gz"/>
+        <output.street-names value="true"/>
+        <output.original-names value="true"/>
+        <ptstop-output value="osm_stops.add.xml"/>
+        <ptline-output value="osm_ptlines.xml"/>
+        <ptline-clean-up value="true"/>
+    </output>
+
+    <projection>
+        <proj.utm value="true"/>
+    </projection>
+
+    <processing>
+        <geometry.remove value="true"/>
+    </processing>
+
+    <tls_building>
+        <tls.discard-simple value="true"/>
+        <tls.join value="true"/>
+        <tls.guess-signals value="true"/>
+        <tls.default-type value="actuated"/>
+    </tls_building>
+
+    <ramp_guessing>
+        <ramps.guess value="true"/>
+    </ramp_guessing>
+
+    <junctions>
+        <junctions.join value="true"/>
+    </junctions>
+
+    <railway>
+        <railway.topology.repair value="true"/>
+    </railway>
+
+    <report>
+        <verbose value="true"/>
+    </report>
+
+</netconvertConfiguration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <busStop id="-1348093280" name="Carretera de Málaga 54 - Frente Las Torres" lane="-28375376#11_0" startPos="11.64" endPos="26.64" friendlyPos="true" lines="121 4 N1 U1">
+        <access lane="824621859#3_0" pos="0.20" length="34.73" friendlyPos="1"/>
+        <access lane="824621859#4_0" pos="19.26" length="6.59" friendlyPos="1"/>
+        <access lane="824861907#1_0" pos="43.29" length="30.72" friendlyPos="1"/>
+        <access lane="824861907#2_0" pos="0.00" length="35.32" friendlyPos="1"/>
+        <access lane="835159072#1_0" pos="0.00" length="33.01" friendlyPos="1"/>
+    </busStop>
+    <busStop id="-6323947248" name="Carretera de Málaga - Villarejo" lane="-1286513333_0" startPos="0.00" endPos="7.28" friendlyPos="true" lines="121 N1 U1">
+        <access lane="438422159#2_0" pos="0.00" length="21.54" friendlyPos="1"/>
+        <access lane="661060653#1_0" pos="0.00" length="17.66" friendlyPos="1"/>
+        <access lane="661060654_0" pos="0.20" length="13.68" friendlyPos="1"/>
+        <access lane="822173255#1_0" pos="23.99" length="0.02" friendlyPos="1"/>
+        <access lane="822173257#1_0" pos="0.00" length="16.33" friendlyPos="1"/>
+    </busStop>
+    <busStop id="-7183668867" name="Ribera del Beiro - Frente a 14" lane="-467786354#3_0" startPos="0.00" endPos="1.37" friendlyPos="true" lines="5"/>
+    <busStop id="-7190350786" name="Arabial 109" lane="-941033579#3_0" startPos="5.18" endPos="20.18" friendlyPos="true" lines="25"/>
+    <busStop id="-7190350787" name="Plaza de la Ilusión" lane="-43548757#1_0" startPos="1.56" endPos="16.56" friendlyPos="true" lines="25"/>
+    <busStop id="-7190350789" name="Mecina Bombarón" lane="-43548770#1_0" startPos="40.63" endPos="55.63" friendlyPos="true" lines="25"/>
+    <busStop id="1144242376" name="Avenida de la Constitución 50 - Caleta - Hospital" lane="155575181#5_0" startPos="37.08" endPos="52.08" friendlyPos="true" lines="N5 N1 N6 U1 11 21"/>
+    <busStop id="1348093285" name="Carretera de Málaga - Villa Pineda" lane="669904986_0" startPos="0.00" endPos="9.24" friendlyPos="true" lines="111 4 U1 N1">
+        <access lane="43835912#0_0" pos="6.73" length="3.56" friendlyPos="1"/>
+        <access lane="45698748#4_0" pos="8.68" length="7.71" friendlyPos="1"/>
+        <access lane="822173275#5_0" pos="2.24" length="15.74" friendlyPos="1"/>
+        <access lane="822173275#6_0" pos="1.47" length="12.27" friendlyPos="1"/>
+        <access lane="822173293#0_0" pos="0.00" length="14.75" friendlyPos="1"/>
+    </busStop>
+    <busStop id="1728805946" name="Camino de Ronda 210" lane="1057595866#7_0" startPos="5.97" endPos="20.97" friendlyPos="true" lines="121 5 9"/>
+    <busStop id="3071122299" name="Camino de Ronda 184" lane="1325622111#1_0" startPos="18.89" endPos="33.89" friendlyPos="true" lines="121 5 9"/>
+    <busStop id="3071122309" name="Cruz del Sur 2 - Villarejo" lane="262293606#2_0" startPos="0.00" endPos="15.00" friendlyPos="true" lines="9"/>
+    <busStop id="3071122310" name="Avenida de Andalucía 18" lane="672480476#2_0" startPos="44.24" endPos="59.24" friendlyPos="true" lines="N1 U1 11 21"/>
+    <busStop id="3198781217" name="Avenida del Sur" lane="893679599#0_0" startPos="0.00" endPos="15.00" friendlyPos="true" lines="0124"/>
+    <trainStop id="4211639685" name="Luis Amador" lane="520308748#4_0" startPos="0.00" endPos="78.04" friendlyPos="true" lines="L1">
+        <access lane="43787289#6_0" pos="38.16" length="18.77" friendlyPos="1"/>
+        <access lane="814928747#4_0" pos="38.14" length="22.18" friendlyPos="1"/>
+        <access lane="814928772_0" pos="53.99" length="9.03" friendlyPos="1"/>
+        <access lane="832176504#1_0" pos="21.55" length="18.96" friendlyPos="1"/>
+        <access lane="832176504#2_0" pos="0.00" length="24.91" friendlyPos="1"/>
+    </trainStop>
+    <busStop id="4215841935" name="Caleta - Hospital" lane="155575181#5_0" startPos="81.53" endPos="96.53" friendlyPos="true" lines="4"/>
+    <busStop id="4215841937" name="Caleta - Juzgados" lane="179966277#0_0" startPos="0.88" endPos="15.88" friendlyPos="true" lines="4">
+        <access lane="28238891#0_0" pos="0.00" length="21.20" friendlyPos="1"/>
+        <access lane="28238891#1_0" pos="0.00" length="25.39" friendlyPos="1"/>
+        <access lane="660237801#4_0" pos="75.07" length="18.35" friendlyPos="1"/>
+        <access lane="660237801#5_0" pos="9.41" length="4.88" friendlyPos="1"/>
+        <access lane="660237802#0_0" pos="0.00" length="18.75" friendlyPos="1"/>
+    </busStop>
+    <busStop id="4215841938" name="Villarejo" lane="814532803#0_0" startPos="0.00" endPos="15.00" friendlyPos="true" lines="4 11"/>
+    <busStop id="4428321978" name="Cruz del Sur 3 - Villarejo" lane="814532803#0_0" startPos="50.72" endPos="65.72" friendlyPos="true" lines="N3 9 5 21"/>
+    <trainStop id="5071568580" name="Luis Amador" lane="520308747#2_0" startPos="0.00" endPos="78.04" friendlyPos="true" lines="L1">
+        <access lane="43787289#6_0" pos="38.09" length="13.38" friendlyPos="1"/>
+        <access lane="814928747#4_0" pos="38.08" length="16.79" friendlyPos="1"/>
+        <access lane="814928772_0" pos="53.94" length="3.64" friendlyPos="1"/>
+        <access lane="832176504#1_0" pos="21.55" length="24.18" friendlyPos="1"/>
+        <access lane="832176504#2_0" pos="0.00" length="29.82" friendlyPos="1"/>
+    </trainStop>
+    <busStop id="5592213425" name="Carretera de Málaga - Las Torres" lane="28375376#10_0" startPos="3.83" endPos="18.83" friendlyPos="true" lines="111 4 U1 N1">
+        <access lane="104739915#0_0" pos="0.00" length="36.00" friendlyPos="1"/>
+        <access lane="824621859#4_0" pos="32.83" length="28.71" friendlyPos="1"/>
+        <access lane="824621859#5_0" pos="0.00" length="37.43" friendlyPos="1"/>
+        <access lane="824621861#1_0" pos="0.20" length="35.78" friendlyPos="1"/>
+        <access lane="824861907#1_0" pos="29.98" length="8.24" friendlyPos="1"/>
+    </busStop>
+    <trainStop id="5902085860" name="Villarejo" lane="1411944496#1_0" startPos="0.00" endPos="78.12" friendlyPos="true" lines="L1">
+        <access lane="262293606#2_0" pos="21.75" length="14.96" friendlyPos="1"/>
+        <access lane="660237822#0_0" pos="56.33" length="23.73" friendlyPos="1"/>
+        <access lane="661060650_0" pos="56.51" length="27.36" friendlyPos="1"/>
+        <access lane="814532803#0_0" pos="52.19" length="23.82" friendlyPos="1"/>
+        <access lane="814532805#1_0" pos="0.20" length="36.48" friendlyPos="1"/>
+    </trainStop>
+    <trainStop id="5902085861" name="Villarejo" lane="1411944498#2_0" startPos="0.00" endPos="78.07" friendlyPos="true" lines="L1">
+        <access lane="262293606#2_0" pos="21.66" length="21.09" friendlyPos="1"/>
+        <access lane="660237822#0_0" pos="56.37" length="29.85" friendlyPos="1"/>
+        <access lane="661060650_0" pos="56.55" length="21.23" friendlyPos="1"/>
+        <access lane="814532803#0_0" pos="52.31" length="17.69" friendlyPos="1"/>
+        <access lane="814532805#1_0" pos="0.00" length="36.30" friendlyPos="1"/>
+    </trainStop>
+    <trainStop id="5902085862" name="Caleta" lane="1411944492#2_0" startPos="0.00" endPos="88.99" friendlyPos="true" lines="L1">
+        <access lane="155575181#0_0" pos="42.20" length="24.10" friendlyPos="1"/>
+        <access lane="155575181#3_0" pos="0.00" length="55.07" friendlyPos="1"/>
+        <access lane="664931739#3_0" pos="65.56" length="29.26" friendlyPos="1"/>
+        <access lane="771287182_0" pos="54.35" length="53.74" friendlyPos="1"/>
+        <access lane="83232367_0" pos="0.00" length="50.35" friendlyPos="1"/>
+    </trainStop>
+    <busStop id="5930737419" name="Avenida de Andalucía - Frente a IES Virgen de las Nieves" lane="814532777#0_0" startPos="16.98" endPos="31.98" friendlyPos="true" lines="9"/>
+    <busStop id="5930737424" name="Avenida de Andalucía 1" lane="814532777#1_0" startPos="63.94" endPos="78.94" friendlyPos="true" lines="0124 0126"/>
+    <busStop id="5930737425" name="Avenida de Andalucía 1" lane="6065708#2_0" startPos="13.25" endPos="28.25" friendlyPos="true" lines="0225 0226 0323 0325 0124 0126"/>
+    <busStop id="5930737427" name="Avenida de Andalucía 38 - IES Virgen de las Nieves" lane="814532778#1_0" startPos="5.89" endPos="20.89" friendlyPos="true" lines="9 0126"/>
+    <busStop id="5985342188" name="Francisco Ayala 2" lane="764137061#3_0" startPos="8.93" endPos="23.93" friendlyPos="true" lines="0120 0122B 0122A">
+        <access lane="764142046#7_0" pos="64.21" length="27.12" friendlyPos="1"/>
+        <access lane="814928747#4_0" pos="62.14" length="32.17" friendlyPos="1"/>
+        <access lane="814928747#5_0" pos="17.47" length="31.63" friendlyPos="1"/>
+        <access lane="814928747#6_0" pos="16.69" length="3.42" friendlyPos="1"/>
+        <access lane="814928756_0" pos="0.00" length="28.70" friendlyPos="1"/>
+    </busStop>
+    <busStop id="5985342189" name="Francisco Pradilla" lane="43787288#2_0" startPos="42.52" endPos="57.52" friendlyPos="true" lines="0120 0122B 0122A"/>
+    <busStop id="5985342190" name="Avenida del Sur - Delegación Provincial de Salud" lane="893679599#0_0" startPos="0.00" endPos="15.00" friendlyPos="true" lines="0124 21"/>
+    <busStop id="6043563037" name="Carretera de Málaga 69" lane="545119343#0_0" startPos="200.80" endPos="215.80" friendlyPos="true" lines="111 4 U1 9 N1">
+        <access lane="146023944#1_0" pos="49.49" length="114.35" friendlyPos="1"/>
+        <access lane="628544542#1_0" pos="169.07" length="81.72" friendlyPos="1"/>
+        <access lane="821623587#0_0" pos="0.00" length="143.63" friendlyPos="1"/>
+        <access lane="821623590#0_0" pos="25.37" length="148.90" friendlyPos="1"/>
+        <access lane="824109172#2_0" pos="180.39" length="87.98" friendlyPos="1"/>
+    </busStop>
+    <busStop id="6043563038" name="Circunvalación Encina 4" lane="45702373#2_0" startPos="13.10" endPos="28.10" friendlyPos="true" lines="121 4 9">
+        <access lane="1485941887#2_0" pos="28.47" length="7.50" friendlyPos="1"/>
+        <access lane="824135363#1_0" pos="48.50" length="20.92" friendlyPos="1"/>
+        <access lane="824621822#4_0" pos="44.24" length="38.55" friendlyPos="1"/>
+        <access lane="824621833#1_0" pos="8.23" length="34.89" friendlyPos="1"/>
+        <access lane="824621834#1_0" pos="0.00" length="35.15" friendlyPos="1"/>
+    </busStop>
+    <busStop id="6043563040" name="Avenida de Andalucía 27" lane="120461146#2_0" startPos="0.29" endPos="15.29" friendlyPos="true" lines="9 0126"/>
+    <busStop id="6043563042" name="Camino de Ronda 177 - Estadio de la Juventud" lane="151640842#10_0" startPos="0.00" endPos="12.36" friendlyPos="true" lines="111 9 5 11"/>
+    <busStop id="6043563044" name="Camino de Ronda 157" lane="211675607#2_0" startPos="45.07" endPos="60.07" friendlyPos="true" lines="111 9 5 11"/>
+    <busStop id="6043563045" name="Camino de Ronda 153" lane="635421584#2_0" startPos="2.21" endPos="17.21" friendlyPos="true" lines="111 9 5 11"/>
+    <busStop id="6045643372" name="Avenida de Andalucía - Sindicatos" lane="316341981#1_0" startPos="61.19" endPos="76.19" friendlyPos="true" lines="121 4 9"/>
+    <busStop id="6045643374" name="Camino de Ronda 194 - Estadio de la Juventud" lane="374796807#3_0" startPos="0.00" endPos="14.23" friendlyPos="true" lines="121 5 9"/>
+    <busStop id="6045643376" name="Camino de Ronda 172" lane="943229538#0_0" startPos="37.94" endPos="52.94" friendlyPos="true" lines="121 5 9"/>
+    <trainStop id="6755607702" name="Granada" lane="1468861970_0" startPos="0.00" endPos="43.41" friendlyPos="true">
+        <access lane="1057759119#0_0" pos="371.64" length="21.24" friendlyPos="1"/>
+        <access lane="1057759120#0_0" pos="371.12" length="7.74" friendlyPos="1"/>
+        <access lane="1057759121#3_0" pos="176.40" length="43.79" friendlyPos="1"/>
+        <access lane="708485337#0_0" pos="0.00" length="70.32" friendlyPos="1"/>
+        <access lane="708498158#5_0" pos="71.05" length="29.66" friendlyPos="1"/>
+    </trainStop>
+    <trainStop id="6755607703" name="Granada" lane="120446615#1_0" startPos="171.22" endPos="371.22" friendlyPos="true" lines="AVANT">
+        <access lane="1057759119#0_0" pos="371.68" length="8.32" friendlyPos="1"/>
+        <access lane="1057759120#0_0" pos="371.23" length="20.67" friendlyPos="1"/>
+        <access lane="1057759121#3_0" pos="176.50" length="30.86" friendlyPos="1"/>
+        <access lane="708485337#0_0" pos="0.00" length="81.59" friendlyPos="1"/>
+        <access lane="708498158#5_0" pos="71.11" length="42.58" friendlyPos="1"/>
+    </trainStop>
+    <busStop id="7069414902" name="Avenida del Sur - Delegación Provincial de Salud" lane="893679599#0_0" startPos="5.61" endPos="20.61" friendlyPos="true" lines="N3 N1"/>
+    <busStop id="7069414903" name="Avenida de la Constitución 41 - Caleta - Juzgados" lane="179966277#0_0" startPos="22.65" endPos="37.65" friendlyPos="true" lines="N3 N1 21">
+        <access lane="197179226#7_0" pos="78.44" length="30.10" friendlyPos="1"/>
+        <access lane="660237801#0_0" pos="0.00" length="21.81" friendlyPos="1"/>
+        <access lane="660237801#5_0" pos="30.58" length="7.08" friendlyPos="1"/>
+        <access lane="666446468#0_0" pos="0.00" length="21.91" friendlyPos="1"/>
+        <access lane="771287179_0" pos="60.34" length="30.04" friendlyPos="1"/>
+    </busStop>
+    <busStop id="7086064396" name="Francisco Pradilla - Frente a 6" lane="151640853#2_0" startPos="36.36" endPos="51.36" friendlyPos="true" lines="N3 21"/>
+    <busStop id="7086064397" name="Francisco Pradilla 6" lane="43787288#2_0" startPos="40.40" endPos="55.40" friendlyPos="true" lines="21"/>
+    <busStop id="7086064400" name="Francisco Ayala 29" lane="764142046#3_0" startPos="49.72" endPos="64.72" friendlyPos="true" lines="N3"/>
+    <busStop id="7183668868" name="Ribera del Beiro 10 - Mondragones" lane="828792817#2_0" startPos="1.37" endPos="16.37" friendlyPos="true" lines="N5 U1 5 N6"/>
+    <busStop id="7183668869" name="Ribera del Beiro - Hospital Materno Infantil" lane="467786360#1_0" startPos="19.93" endPos="34.93" friendlyPos="true" lines="5"/>
+    <busStop id="7183668870" name="Nuestra Señora de la Salud 5" lane="29201059#0_0" startPos="20.13" endPos="35.13" friendlyPos="true" lines="5"/>
+    <busStop id="7190350788" name="Ramón y Cajal" lane="515270232#1_0" startPos="7.95" endPos="22.95" friendlyPos="true" lines="25"/>
+    <busStop id="9781348330" name="Avenida de Andalucía 2" lane="120461146#2_0" startPos="2.10" endPos="17.10" friendlyPos="true" lines="0124"/>
+    <busStop id="9781348352" name="Avenida de Andalucía 2" lane="814532778#1_0" startPos="3.60" endPos="18.60" friendlyPos="true" lines="0225 0226 0124"/>
+</additional>

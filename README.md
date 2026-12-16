@@ -22,11 +22,18 @@ Objectives
 ----------------------
 Technologies
 ----------------------
-Python
-Eclipse SUMO
-TraCI
-OpenStreetMap
+Python: lenguaje de programación principal que decidirá qué hacer con el tráfico.
+
+Eclipse SUMO-GUI: Permite la simulación del tráfico.
+
+TraCI: interfaz de comunicación entrey Python y SUMO.
+
+OpenStreetMap: contiene los datos geográficos.
+
+OSM Web Wizard: Selecciona la zona y prepara los datos.
+
 Pandas
+
 Matplotlib
 
 ---------------------
@@ -40,3 +47,4 @@ Author
 ---------------------
 
 Toni Verger Vallespir
+
