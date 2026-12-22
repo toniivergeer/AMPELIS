@@ -54,8 +54,72 @@ Fin del trabajo por hoy. El próximo día, si quiero volver a abrir el mapa ya c
 En la próxima sesión se comprobará la simulación, entenderemos los archivos generados y trabajaremos con Python. El progreso también está guardado en una conversación con una Inteligencia Artifical.
 
 -----------------------
-(II) TÍTULO: --/--/----
+(II) TÍTULO: 22/12/2026
 -----------------------
+
+Segundo día.
+
+Antes de empezar, hemos redefinido los objetivos y los módulos de este proyecto:
+
+El objetivo principal es el análisis y evaluación de la red urbana de la ciudad de Granada mediante la simulación de tráfico, algoritmos de análisis e inteligencia artificial: con el fin de detectar problemas de circulación y, posteriormente, estudiar posibles soluciones.
+
+Distinguimos dos tipos de eficiencia a tener en cuenta:
+
+- Eficiencia intrínseca: cómo funciona la infraestructura en relación con su capacidad y características.
+- Eficiencia operativa: cómo funciona realmente bajo una determinada demanda de tráfico.
+
+Vamos a trabajar principalmente, gracias al simulador, sobre la eficiencia operativa.
+
+Se divide el proyecto en seis módulos independientes:
+
+1. CONSTRUCCIÓN DE LA NETWORK: Construcción de la red viaria. Obtener y preparar la red de calles e intersecciones.
+
+2. GENERACIÓN DE ESCENARIO: Generación de escenarios de circulación. Definir cuántos vehículos circulan, de dónde vienen y adónde van.
+
+3. MOTOR DE SIMULACIÓN: Ejecución de la simulación. Ejecutar el tráfico y permitir que Python interactúe con SUMO.
+
+4. DATA ANALYSIS: Recopilación y procesamiento de métricas. Extraer y organizar las métricas de cada tramo.
+
+5A. ÍNDICE DE EFICIENCIA: Índice matemático y clasificación de las diferentes zonas.
+
+5B. ANÁLISIS DE IA: Detección de patrones y anomalías.
+
+6. OPTIMIZACIÓN Y VISUALIZACIÓN: Valoración final, visualización y comparaciones. Presentación de resultados.
+
+---
+
+Decidimos también los indicadores, ya que una carretera tiene congestiones diferentes dependiendo del momento. Entonces, para cada tramo 't' definimos los siguientes datos:
+
+    VARIABLE            DESCRIPCIÓN              NOTACIÓN
+    V                   Velocidad media          (km/h)
+    T                   Tiempo de recorrido      (sg)
+    W                   Tiempo de espera         (sg)
+    Q                   Longitud media de cola   (vehículos)
+    D                   Densidad                 (vehículos/km)
+    F                   Flujo                    (vehículos/hora)
+
+Los datos serán obtenidos mediante TraCI y sus mecanismos que nos permiten recopilar estadísticas de la simulación de SUMO. Es importante diferenciar el flujo de la densidad: tener muchos vehículos no implica mal flujo de éste.
+
+A cada indicador le construiremos una combinación ponderada. Definimos la variable AEI como el Índice de Eficiencia de Ampelis, con una escala de 0 a 100:
+    0 - 24 MUY deficiente.
+    25 - 44 Deficiente.
+    45 - 64 Mejorable.
+    64 - 79 Eficiente.
+    80 - 100 MUY eficiente.
+
+AEI_i = \sum_{j=1}^{n} w_j S_{ij}
+
+Cada tramo i será analizado por el índice mediante el cociente de la puntuación normalizada del indicador j en el tramo i (S) y el peso asignado al indicador (w) 
+    Notas:  - La suma de los pesos será 1.
+            - El peso de los indicadores aún no está definido.
+
+Posteriormente, el índice AEI evaluará la eficiencia. Machine Learning nos ayudará a descubrir patrones y explicar comportamientos.
+
+Se propone, mediante IA, experimentar con algoritmos como:
+- K-Means: agrupación de tramos según sus características.
+- Random Forest: predicción y análisis de importancia de variables.
+- XGBoost: predicción de indicadores de tráfico.
+- Redes neuronales: modelos más complejos cuando dispongamos de suficientes datos.
 
 
 -----------------------
