@@ -61,30 +61,153 @@ Segundo día.
 
 Antes de empezar, hemos redefinido los objetivos y los módulos de este proyecto:
 
-El objetivo principal es el análisis y evaluación de la red urbana de la ciudad de Granada mediante la simulación de tráfico, algoritmos de análisis e inteligencia artificial: con el fin de detectar problemas de circulación y, posteriormente, estudiar posibles soluciones.
+El objetivo principal es el análisis y evaluación de la red urbana de la ciudad de Granada mediante la simulación de tráfico, algoritmos de análisis y machine learning: con el fin de detectar problemas de circulación y, posteriormente, estudiar posibles soluciones.
 
-Distinguimos dos tipos de eficiencia a tener en cuenta:
+Nos centraremos principalmente, gracias al simulador, en la Eficiencia Operativa: cómo funciona realmente bajo una determinada demanda de tráfico.
 
-- Eficiencia intrínseca: cómo funciona la infraestructura en relación con su capacidad y características.
-- Eficiencia operativa: cómo funciona realmente bajo una determinada demanda de tráfico.
+El proyecto se definirá en 6 módulos independientes y ordenados que segmentarán el trabajo:
 
-Vamos a trabajar principalmente, gracias al simulador, sobre la eficiencia operativa.
+Stage 1. CONSTRUCCIÓN DE LA NETWORK: 
 
-Se divide el proyecto en seis módulos independientes:
+        Este módulo se encargará de obtener y preparar la representación digital de la red de carreteras y calles de Granada.
 
-1. CONSTRUCCIÓN DE LA NETWORK: Construcción de la red viaria. Obtener y preparar la red de calles e intersecciones.
+        Para ello, se utilizará OpenStreetMap (OSM) como fuente de información geográfica y SUMO como herramienta para transformar esos datos en una red viaria que pueda utilizarse en simulaciones.
 
-2. GENERACIÓN DE ESCENARIO: Generación de escenarios de circulación. Definir cuántos vehículos circulan, de dónde vienen y adónde van.
+        La red estará formada por diferentes elementos:
+        - Nodos (Nodes): representan intersecciones, extremos de carreteras y otros puntos de conexión.
+        - Aristas (Edges): representan los tramos de carretera que conectan los nodos.
+        - Carriles (Lanes): representan los carriles disponibles en cada tramo.
+        - Intersecciones (Junctions): representan los puntos donde se conectan diferentes vías.
+        - Conexiones (Connections): definen los movimientos permitidos entre carriles y tramos.
+        Además, será necesario establecer una relación entre los elementos internos de SUMO y las calles reales de Granada. Esto permitirá que el sistema no trabaje únicamente con tramos individuales, sino que también pueda analizar calles completas y zonas de la ciudad.
 
-3. MOTOR DE SIMULACIÓN: Ejecución de la simulación. Ejecutar el tráfico y permitir que Python interactúe con SUMO.
+        Resultado del módulo: una representación digital de la red viaria de Granada preparada para ser utilizada por el motor de simulación.
 
-4. DATA ANALYSIS: Recopilación y procesamiento de métricas. Extraer y organizar las métricas de cada tramo.
+Stage 2. GENERACIÓN DE ESCENARIO: 
 
-5A. ÍNDICE DE EFICIENCIA: Índice matemático y clasificación de las diferentes zonas.
+        Una vez construida la red viaria, será necesario definir las condiciones de tráfico que se quieren simular.
 
-5B. ANÁLISIS DE IA: Detección de patrones y anomalías.
+        Este módulo se encargará de generar los diferentes escenarios que posteriormente serán ejecutados por SUMO.
 
-6. OPTIMIZACIÓN Y VISUALIZACIÓN: Valoración final, visualización y comparaciones. Presentación de resultados.
+        Para ello, se deberán establecer los siguientes parámetros:
+        - Demanda de tráfico: cantidad de vehículos que circulan por la red.
+        - Origen y destino: puntos entre los que se desplazan los vehículos.
+        - Rutas: caminos que seguirán los vehículos para llegar a sus destinos.
+        - Horario de salida: momento en el que cada vehículo comienza su recorrido.
+        - Tipos de vehículos: coches, motocicletas, autobuses, camiones, etc.
+        - Comportamiento de los vehículos: parámetros que determinan aspectos como la velocidad, aceleración o distancia de seguridad.
+        Se podrán generar diferentes escenarios para representar distintas situaciones de tráfico:
+        - Tráfico bajo.
+        - Tráfico medio.
+        - Horas punta.
+        - Situaciones de congestión elevada.
+        Inicialmente, se utilizarán escenarios sintéticos, es decir, situaciones de tráfico generadas artificialmente. En el futuro, se podrán incorporar datos reales para conseguir simulaciones más representativas de la movilidad de Granada.
+
+        También será importante garantizar la reproducibilidad de los experimentos. Para ello, se almacenarán los parámetros utilizados en cada escenario, incluyendo la demanda, la duración de la simulación y las semillas aleatorias.
+
+        Resultado del módulo: un escenario de tráfico completo y reproducible, preparado para ejecutarse sobre la red viaria.
+
+Stage 3. MOTOR DE SIMULACIÓN: 
+
+        Este módulo será el encargado de ejecutar las simulaciones de tráfico utilizando SUMO (Simulation of Urban MObility).
+
+        SUMO permite simular el movimiento de vehículos dentro de una red viaria, teniendo en cuenta diferentes factores como:
+        - Velocidad y aceleración de los vehículos.
+        - Distancia de seguridad entre vehículos.
+        - Cambios de carril.
+        - Interacciones entre vehículos.
+        - Funcionamiento de los semáforos.
+        - Congestiones y formación de colas.
+        Para controlar las simulaciones desde Python se utilizará TraCI (Traffic Control Interface), una interfaz que permite establecer una comunicación entre Python y SUMO.
+
+        Gracias a TraCI, AMPELIS podrá consultar información durante la ejecución de la simulación, como la posición, velocidad o estado de los vehículos. También permitirá modificar determinados elementos, como las rutas de los vehículos o la configuración de los semáforos.
+
+        El motor de simulación no será el encargado de determinar si una carretera es eficiente o ineficiente. Su función será reproducir el comportamiento del tráfico y proporcionar los datos necesarios para realizar posteriormente ese análisis.
+
+        Resultado del módulo: una simulación ejecutada y una recopilación de datos sobre el comportamiento del tráfico.
+
+Stage 4. DATA ANALYSIS:
+
+        Una vez finalizada la simulación, será necesario procesar la información obtenida para extraer indicadores que permitan evaluar el funcionamiento de la red viaria.
+
+        Este módulo se encargará de recopilar, organizar y analizar los datos generados por SUMO y TraCI.
+
+        Entre los principales indicadores que se estudiarán se encuentran:
+        - Velocidad media: velocidad promedio de los vehículos en un tramo.
+        - Tiempo de viaje: tiempo que necesitan los vehículos para recorrer un determinado tramo o calle.
+        - Tiempo de espera: tiempo durante el cual los vehículos permanecen detenidos o esperando.
+        - Longitud de las colas: cantidad de vehículos acumulados en determinadas zonas.
+        - Densidad de tráfico: número de vehículos presentes por unidad de longitud.
+        - Flujo de tráfico: cantidad de vehículos que atraviesan un determinado punto durante un intervalo de tiempo.
+        - Ocupación: proporción del espacio de la vía ocupado por los vehículos.
+        Los datos deberán organizarse de manera que puedan analizarse a diferentes niveles:
+        1. Tramos: análisis individual de cada segmento de carretera.
+        2. Calles: agrupación de varios tramos que pertenecen a una misma calle.
+        3. Zonas: análisis conjunto de diferentes calles dentro de una determinada área de Granada.
+        También será necesario realizar tareas de limpieza y validación de los datos, evitando que valores ausentes, simulaciones incompletas o situaciones especiales distorsionen los resultados.
+
+        Inicialmente, los datos se almacenarán en archivos CSV, aunque en fases posteriores se podrá estudiar la incorporación de una base de datos.
+
+        Resultado del módulo: un conjunto de datos estructurado y procesado que servirá como entrada para los algoritmos de evaluación.
+
+Stage 5. ÍNDICE DE EFICIENCIA Y ANÁLISIS DE IA:
+
+        Este módulo constituye una de las partes centrales de AMPELIS. Su objetivo será transformar los indicadores obtenidos en la fase anterior en información útil para determinar el funcionamiento de la red viaria.
+
+        Se dividirá en dos líneas de análisis complementarias.
+
+        Se desarrollará un índice matemático denominado AMPELIS Efficiency Index (AEI), cuyo objetivo será asignar una puntuación de eficiencia a cada tramo de carretera.
+
+        El índice tendrá una escala de 0 a 100, donde las puntuaciones más elevadas representarán un funcionamiento más eficiente.
+
+        Para calcularlo se combinarán diferentes indicadores, previamente normalizados para que puedan compararse entre sí.
+
+        Posteriormente, se desarrollarán métodos para obtener índices de eficiencia de calles completas y zonas, teniendo en cuenta factores como la longitud de los tramos y el volumen de tráfico.
+
+        Es importante que el índice tenga en cuenta las características de cada vía y las condiciones del escenario simulado. Por ejemplo, una carretera con poco tráfico no debe considerarse automáticamente eficiente por el simple hecho de presentar velocidades elevadas.
+
+        Además del índice matemático, AMPELIS incorporará técnicas de inteligencia artificial para detectar patrones y relaciones que no siempre resultan evidentes mediante un análisis tradicional
+
+        Entre las posibles aplicaciones se encuentran:
+        - Clustering: agrupar tramos de carretera que presentan comportamientos similares.
+        - Detección de anomalías: identificar tramos cuyo comportamiento se aleja considerablemente del habitual.
+        - Predicción: estimar variables como los tiempos de viaje o los niveles de congestión.
+        - Análisis de variables: estudiar qué factores están más relacionados con el comportamiento del tráfico.
+        Se podrán estudiar algoritmos como K-Means, Random Forest o XGBoost, dependiendo del problema que se quiera resolver y de la cantidad de datos disponibles.
+
+        La incorporación de estos algoritmos será progresiva, comenzando por técnicas sencillas y avanzando hacia modelos más complejos cuando se disponga de suficientes datos fiables.
+
+        Resultado del módulo: una puntuación de eficiencia para cada tramo, junto con su clasificación correspondiente e información adicional sobre patrones de tráfico, anomalías y posibles predicciones que complemente la evaluación matemática.
+
+Stage 6. OPTIMIZACIÓN Y VISUALIZACIÓN: 
+
+        La última etapa tendrá como objetivo utilizar los resultados obtenidos para proponer y evaluar posibles mejoras en la red viaria.
+
+        Una vez identificados los tramos y calles con peor comportamiento, se podrán estudiar diferentes alternativas para mejorar su funcionamiento.
+
+        Entre las posibles medidas se encuentran:
+        - Modificación de los tiempos de los semáforos.
+        - Coordinación de semáforos para favorecer la circulación.
+        - Redistribución de determinados flujos de tráfico.
+        - Modificación de rutas.
+        - Cambios en la organización de determinadas intersecciones.
+        - Evaluación de diferentes escenarios de demanda.
+        Cada alternativa se implementará en una nueva simulación y sus resultados se compararán con los obtenidos en el escenario inicial.
+
+        De esta manera, se podrá estudiar si una determinada modificación consigue reducir los tiempos de espera, disminuir las colas o mejorar el índice de eficiencia AEI.
+
+        Por otra parte, este módulo también se encargará de presentar los resultados de forma visual e intuitiva.
+
+        Se pretende desarrollar una interfaz que permita:
+        - Visualizar un mapa de Granada con los tramos clasificados según su eficiencia.
+        - Identificar las calles y zonas con mayores problemas.
+        - Consultar los indicadores de tráfico de cada tramo.
+        - Comparar diferentes escenarios de simulación.
+        - Analizar la evolución del tráfico a lo largo del tiempo.
+        - Visualizar los resultados antes y después de aplicar una medida de optimización.
+        La representación geográfica será especialmente importante, ya que permitirá localizar rápidamente los problemas detectados y comprender cómo afectan a las zonas próximas.
+
+        Resultado del módulo: propuestas de mejora evaluadas mediante simulación y una representación visual de los resultados obtenidos.
 
 ---
 
