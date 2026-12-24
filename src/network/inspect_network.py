@@ -92,3 +92,63 @@ print("-----------------------")
 for number in sorted(set(len(edge.getLanes()) for edge in edges)):
     count = sum(1 for edge in edges if len(edge.getLanes()) == number)
     print(f"{number} carril(es): {count} edges")
+
+# ANALIZAR LOS EDGES MÁS CORTOS
+
+shortest_edges = sorted( # Nos permite ordenar una colección de elementos.
+    edges,
+    key=lambda edge: edge.getLength() # Los ordenaremos por longitud.
+)[:10] # Solo queremos los 10 primeros resultados.
+
+print("\n10 EDGES MÁS CORTOS")
+print("-------------------")
+
+for edge in shortest_edges:
+    print(f"\nID: {edge.getID()}")
+    print(f"Longitud: {edge.getLength():.2f} m") 
+    print(f"Origen: {edge.getFromNode().getID()}")
+    print(f"Destino: {edge.getToNode().getID()}")
+
+# INFORMACIÓN GEOMÉTRICA DE UN EDGE
+
+edge_id = "1119212212#2"
+edge = net.getEdge(edge_id)
+
+print("\nGEOMETRÍA DEL EDGE")
+print("------------------")
+
+print(f"ID: {edge.getID()}")
+print(f"Longitud: {edge.getLength()} m")
+print(f"Coordenadas: {edge.getShape()}")
+
+
+# INFORMACIÓN GEOGRÁFICA DEL EDGE
+
+edge_id = "1119212212#2"
+edge = net.getEdge(edge_id)
+
+print("\nINFORMACIÓN GEOGRÁFICA")
+print("----------------------")
+
+print(f"ID: {edge.getID()}")
+print(f"Coordenadas: {edge.getShape()}")
+
+print(f"Nodo origen: {edge.getFromNode().getID()}")
+print(f"Nodo destino: {edge.getToNode().getID()}")
+print(f"Nombre de la vía: {edge.getName()}")
+print(f"Tipo de vía: {edge.getType()}")
+
+# DISTRIBUCIÓN DE TIPOS DE VÍA
+
+from collections import Counter
+
+road_types = Counter(
+    edge.getType()
+    for edge in edges
+)
+
+print("\nDISTRIBUCIÓN DE TIPOS DE VÍA")
+print("----------------------------")
+
+for road_type, count in road_types.most_common():
+    print(f"{road_type}: {count}")

@@ -246,22 +246,29 @@ Se propone, mediante IA, experimentar con algoritmos como:
 
 
 -----------------------
-(III) TÍTULO: 23/12/2026
+(III) TÍTULO: 24/12/2026
+-----------------------
 
-Empezamos con el Stage 1.
+Empezamos con el Stage 1: Construcción de la Network.
 
 Para esto entendemos las representaciones de SUMO:
     1. Nodos: puntos que conectan tramos de carreteras (intersecciones, extremos de vías...)
     2. Aristas (edges): tramos de carreteras que conectan dos nodos.
     3. Carriles (lanes): por donde circulan los vehículos. Cada arista puede tener uno o varios carriles.
 
-Dentro del archivo /src/inspect_network.py preparamos el código. Este código está pensado para comprobar si podemos, a partir de un escenario de SUMO, extraer sus variables y convertirlas a texto interpretable. Empezamos sacando las estadísticas de una red de prueba que generamos previamente:
+Dentro del archivo /src/inspect_network.py preparamos el código. Este código está pensado para comprobar si podemos, a partir de un escenario de SUMO (osm.net.xml.gz), extraer sus variables y convertirlas a texto interpretable, utilizando la biblioteca sumolib. Empezamos sacando las estadísticas de una red de prueba que generamos previamente:
         
         INFORMACIÓN DE LA RED AMPELIS
         -----------------------------
         Número de nodos: 2416
         Número de edges: 4377
         Número de lanes: 4709
+
+Hemos aprendido que un edge no tiene por qué representar una calle completa. Una misma calle puede estar dividida en varios edges: 1.798 de los 4.377 edges tienen menos de 5 metros (41.1%). Estos segmentos son poco representativos y nos pueden alterar las conclusiones finales.
+
+Hemos ido ampliando el programa a las necesidades que iban surgiendo.
+
+Necesitábamos consultar las características individuales de los edges para ver cómo estaban organizadas por SUMO. Hemos apreciado identificadores negativos o nodos cluster (agrupaciones generadas durante el procesamiento de red).
 
         EJEMPLO DE EDGES
         ----------------
@@ -272,6 +279,8 @@ Dentro del archivo /src/inspect_network.py preparamos el código. Este código e
         Longitud: 92.81 metros
         Número de carriles: 1
         Velocidad máxima del tramo: 8.33 m/s
+
+Hemos incorporado nuevos cálculos para conocer mejor las características físicas de nuestra red.
 
         ESTADÍSTICAS DE LA RED
         ----------------------
@@ -289,23 +298,22 @@ Dentro del archivo /src/inspect_network.py preparamos el código. Este código e
         4 carril(es): 2 edges
         5 carril(es): 1 edges
 
-Encontramos nuestro primer problema: 1.798 de los 4.377 edges tienen menos de 5 metros (41.1%). Estos segmentos son poco representativos y nos pueden alterar las conclusiones finales.
+Hemos ordenado ( sorted() ) los edges más cortos por longitud (los 10 / 100 más cortos). Seleccionamos uno de ellos para estudiarlo:
+        ID: 1119212212#2.
+        Longitud: 0,10 metros.
+        Nodo de origen: 12578465002.
+        Nodo de destino: 12578465003.
 
+Mediante edge.getShape() hemos obtenido sus coordenadas geométricas:
 
+        [(619.76, 1338.63), (619.86, 1338.63)]
 
+Hemos localizado mediante la gui de SUMO el segmento, gracias a la herramienta de selección (Localizar -> Aristas).
+Finalmente, consultamos sus metadatos (nombre y tipo de vía [highway.footway]).
 
+        highway.footway indica que es una vía de peatones. Pendiente de analizar: ¿Estamos analizando posibles vías sólo de peatones?
 
-
-
-
-
-
-
-
-
-
-
------------------------
+Instrucciones siguiente sesión: obtener una distribución de los edges según su tipo de vía (getType()), utilizando Counter para conocer cuántos tramos corresponden a cada categoría, para comenzar a clasificar la red y estudiar qué tipos de vías serán relevantes para AMPELIS.
 
 
 -----------------------
