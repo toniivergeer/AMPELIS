@@ -246,7 +246,65 @@ Se propone, mediante IA, experimentar con algoritmos como:
 
 
 -----------------------
-(III) TÍTULO: --/--/----
+(III) TÍTULO: 23/12/2026
+
+Empezamos con el Stage 1.
+
+Para esto entendemos las representaciones de SUMO:
+    1. Nodos: puntos que conectan tramos de carreteras (intersecciones, extremos de vías...)
+    2. Aristas (edges): tramos de carreteras que conectan dos nodos.
+    3. Carriles (lanes): por donde circulan los vehículos. Cada arista puede tener uno o varios carriles.
+
+Dentro del archivo /src/inspect_network.py preparamos el código. Este código está pensado para comprobar si podemos, a partir de un escenario de SUMO, extraer sus variables y convertirlas a texto interpretable. Empezamos sacando las estadísticas de una red de prueba que generamos previamente:
+        
+        INFORMACIÓN DE LA RED AMPELIS
+        -----------------------------
+        Número de nodos: 2416
+        Número de edges: 4377
+        Número de lanes: 4709
+
+        EJEMPLO DE EDGES
+        ----------------
+
+        ID (de SUMO): -10101241#3
+        Origen (nodo que inicia el tramo): 6004518976
+        Destino (nodo que acaba el tramo): cluster_310159683_6004518951_6004518952_7736760592
+        Longitud: 92.81 metros
+        Número de carriles: 1
+        Velocidad máxima del tramo: 8.33 m/s
+
+        ESTADÍSTICAS DE LA RED
+        ----------------------
+        Longitud media: 30.89 m
+        Longitud mínima: 0.10 m
+        Longitud máxima: 2719.18 m
+        Velocidad máxima media: 6.11 m/s
+        Edges menores de 5 metros: 1798
+
+        DISTRIBUCIÓN DE CARRILES
+        -----------------------
+        1 carril(es): 4086 edges
+        2 carril(es): 254 edges
+        3 carril(es): 34 edges
+        4 carril(es): 2 edges
+        5 carril(es): 1 edges
+
+Encontramos nuestro primer problema: 1.798 de los 4.377 edges tienen menos de 5 metros (41.1%). Estos segmentos son poco representativos y nos pueden alterar las conclusiones finales.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 -----------------------
 
 
